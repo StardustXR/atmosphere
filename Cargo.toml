@@ -1,6 +1,6 @@
 [package]
 name = "atmosphere"
-version = "0.53.0-rc.1"
+version = "0.53.0-rc.2"
 edition = "2024"
 description = "Stardust XR's reference environment/homespace client"
 authors = ["Nova King <technobaboo@proton.me>"]
@@ -20,9 +20,9 @@ xdg = "3.0.0"
 ansi_term = "0.12.1"
 
 [dependencies.stardust-xr-fusion]
-version = "0.53.0-rc.1"
+version = "0.53.0-rc.2"
 # git = "https://github.com/StardustXR/core.git"
 
 [dependencies.stardust-xr-asteroids]
-version = "0.53.0-rc.1"
+version = "0.53.0-rc.2"
 # git = "https://github.com/StardustXR/asteroids.git"
